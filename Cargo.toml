@@ -44,7 +44,7 @@ textwrap = "0.16.1"
 tokio = { version = "1.42.0", features = ["rt-multi-thread", "macros"] }
 tokio-stream = { version = "0.1.17", default-features = false }
 tracing = "0.1.41"
-tracing-subscriber = { version = "0.3.19", features = [
+tracing-subscriber = { version = "0.3.20", features = [
     "env-filter",
     "tracing-log",
 ] }
